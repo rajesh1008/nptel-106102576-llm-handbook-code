@@ -1,0 +1,10 @@
+# NPTEL 106102576 — Introduction to Large Language Models (LLMs)
+# Verified offline Python/PyTorch environment dependencies
+torch==2.15.0
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+nbformat==5.11.1
+pytest==9.2.0
+networkx==3.7
+sympy==1.14.0
